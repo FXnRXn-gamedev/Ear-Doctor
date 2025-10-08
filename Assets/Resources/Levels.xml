@@ -1,0 +1,112 @@
+<xml>
+	<!--
+	Lista indeksa itema koji se nalaze u igri (za faze ce se uzimati po redu iz liste itema koja je zadata za odredjeni nivo)
+	0. Toplomer
+	1. Grejac (greje promrzline)
+	2. Sirup
+	3. Stetoskop
+	4. Pinceta za izvlacenje leda
+	5. Flaster
+	6. Igla za sivenje rana
+	7. Prasak za sivenu ranu
+	8. Merac pritiska
+	9. Rendgen
+	10. Skidanje prasine uz pomoc vode (rasprasivac)
+	11. Gips
+	12. Lopata za sneg
+	13. Cekic za razbijanje leda
+	14. Elektrosok
+	15. Fen za topljenje leda
+	16. Krema za posekotine
+	17. Cebe
+	18. Laser za topljenje leda
+	19. Infuzija
+	20. Injekcija
+	21. Makaze za secenje grana
+	22. Sundjer za ciscenje prasine i blata
+	23. Oblacenje odece
+	24. Stapic za grlo
+	25. Kamera
+	26. Rupa u zubu (busilica)
+	27. Alatka za bojenje
+
+	itemDependsOnThisItemList je lista indeksa itema koji treba da se odradi tek nakon ovog itema
+	itemThatNeedsToBeDoneBeforeThisOne je lista itema koji treba da se odradi pre ovog itema
+
+	Znaci ako je itemsList[m] item koji treba da se odradi tek nakon sto je ovaj odradjen je itemDependsOnThisItemList[m] 
+	a item koji treba da se odradi pre ovoga je itemThatNeedsToBeDoneBeforeThisOne[m]
+
+	Ako u listi itema koji treba da se odradi pre ili posle stoji -1 to znaci da ne treba da se odradi nista pre ili posle u zavisnosti od liste
+
+	   -->
+	<level id="1">
+		<numberOfPhases>4</numberOfPhases>
+		<itemsPerPhase>3,5,5,1</itemsPerPhase>
+		<itemsList>0,1,2,3,4,5,6,7,8,9,10,11,12,13</itemsList>
+		<itemDependsOnThisItemList>-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1</itemDependsOnThisItemList>
+		<itemThatNeedsToBeDoneBeforeThisOne>-1,0,1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1</itemThatNeedsToBeDoneBeforeThisOne>
+	</level>
+	<level id="2">
+		<numberOfPhases>4</numberOfPhases>
+		<itemsPerPhase>3,5,5,1</itemsPerPhase>
+		<itemsList>0,1,2,3,4,5,6,7,8,9,10,11,12,13</itemsList>
+		<itemDependsOnThisItemList>-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1</itemDependsOnThisItemList>
+		<itemThatNeedsToBeDoneBeforeThisOne>-1,0,1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1</itemThatNeedsToBeDoneBeforeThisOne>
+	</level>
+	<level id="3">
+		<numberOfPhases>4</numberOfPhases>
+		<itemsPerPhase>3,5,5,1</itemsPerPhase>
+		<itemsList>0,1,2,3,4,5,6,7,8,9,10,11,12,13</itemsList>
+		<itemDependsOnThisItemList>-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1</itemDependsOnThisItemList>
+		<itemThatNeedsToBeDoneBeforeThisOne>-1,0,1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1</itemThatNeedsToBeDoneBeforeThisOne>
+	</level>
+	<level id="4">
+		<numberOfPhases>4</numberOfPhases>
+		<itemsPerPhase>3,5,5,1</itemsPerPhase>
+		<itemsList>0,1,2,3,4,5,6,7,8,9,10,11,12,13</itemsList>
+		<itemDependsOnThisItemList>-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1</itemDependsOnThisItemList>
+		<itemThatNeedsToBeDoneBeforeThisOne>-1,0,1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1</itemThatNeedsToBeDoneBeforeThisOne>
+	</level>
+	<level id="5">
+		<numberOfPhases>4</numberOfPhases>
+		<itemsPerPhase>3,5,5,1</itemsPerPhase>
+		<itemsList>0,1,2,3,4,5,6,7,8,9,10,11,12,13</itemsList>
+		<itemDependsOnThisItemList>-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1</itemDependsOnThisItemList>
+		<itemThatNeedsToBeDoneBeforeThisOne>-1,0,1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1</itemThatNeedsToBeDoneBeforeThisOne>
+	</level>
+	<level id="6">
+		<numberOfPhases>4</numberOfPhases>
+		<itemsPerPhase>3,5,5,1</itemsPerPhase>
+		<itemsList>0,1,2,3,4,5,6,7,8,9,10,11,12,13</itemsList>
+		<itemDependsOnThisItemList>-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1</itemDependsOnThisItemList>
+		<itemThatNeedsToBeDoneBeforeThisOne>-1,0,1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1</itemThatNeedsToBeDoneBeforeThisOne>
+	</level>
+	<level id="7">
+		<numberOfPhases>4</numberOfPhases>
+		<itemsPerPhase>3,5,5,1</itemsPerPhase>
+		<itemsList>0,1,2,3,4,5,6,7,8,9,10,11,12,13</itemsList>
+		<itemDependsOnThisItemList>-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1</itemDependsOnThisItemList>
+		<itemThatNeedsToBeDoneBeforeThisOne>-1,0,1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1</itemThatNeedsToBeDoneBeforeThisOne>
+	</level>
+	<level id="8">
+		<numberOfPhases>4</numberOfPhases>
+		<itemsPerPhase>3,5,5,1</itemsPerPhase>
+		<itemsList>0,1,2,3,4,5,6,7,8,9,10,11,12,13</itemsList>
+		<itemDependsOnThisItemList>-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1</itemDependsOnThisItemList>
+		<itemThatNeedsToBeDoneBeforeThisOne>-1,0,1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1</itemThatNeedsToBeDoneBeforeThisOne>
+	</level>
+	<level id="9">
+		<numberOfPhases>4</numberOfPhases>
+		<itemsPerPhase>3,3,3,2</itemsPerPhase>
+		<itemsList>12,13,15,1,2,0,3,20,23,24,25</itemsList>
+		<itemDependsOnThisItemList>-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1</itemDependsOnThisItemList>
+		<itemThatNeedsToBeDoneBeforeThisOne>-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1</itemThatNeedsToBeDoneBeforeThisOne>
+	</level>
+	<level id="10">
+		<numberOfPhases>4</numberOfPhases>
+		<itemsPerPhase>3,3,3,2</itemsPerPhase>
+		<itemsList>21,17,19,0,22,20,18,4,23,24,25</itemsList>
+		<itemDependsOnThisItemList>-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1</itemDependsOnThisItemList>
+		<itemThatNeedsToBeDoneBeforeThisOne>-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1</itemThatNeedsToBeDoneBeforeThisOne>
+	</level>
+</xml>
